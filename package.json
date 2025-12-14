@@ -1,0 +1,25 @@
+{
+  "name": "acquire",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/PabloSerna4542/acquire#readme",
+  "bugs": {
+    "url": "https://github.com/PabloSerna4542/acquire/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PabloSerna4542/acquire.git"
+  },
+  "license": "ISC",
+  "author": "Pablo Serna Soriano",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0"
+  }
+}
